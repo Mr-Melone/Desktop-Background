@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- RAIN BACKGROUND -->
+<div class="rain"></div>
+
+<div class="overlay">
+
+    <!-- CLOCK -->
+    <div class="analog-clock-container">
+        <div class="analog-clock">
+            <div class="hand hour" id="hourHand"></div>
+            <div class="hand minute" id="minuteHand"></div>
+            <div class="hand second" id="secondHand"></div>
+            <div class="center-dot"></div>
+        </div>
+    </div>
+
+    <!-- BOXES -->
+    <div class="box goals">
+        <h2>Goals</h2>
+        <div class="content" contenteditable="true" data-key="goals"></div>
+    </div>
+
+    <div class="box todo">
+        <h2>To Do</h2>
+        <div class="content" contenteditable="true" data-key="todo"></div>
+    </div>
+
+    <div class="box homework">
+        <h2>Homework</h2>
+        <div class="content" contenteditable="true" data-key="homework"></div>
+    </div>
+
+    <div class="box assessments">
+        <h2>Assessments</h2>
+        <div class="content" contenteditable="true" data-key="assessments"></div>
+    </div>
+
+    <div class="box projects">
+        <h2>Projects</h2>
+        <div class="content" contenteditable="true" data-key="projects"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
